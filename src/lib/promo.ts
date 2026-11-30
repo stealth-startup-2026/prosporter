@@ -48,9 +48,10 @@ export interface SalePromo {
 }
 
 /**
- * Black Friday 2026, 16 to 30 November. Every line is from the client's poster.
+ * Black Friday 2026, 16 November to 6 December (extended from 30 November at
+ * the client's request, 30 Nov). Every other line is from the client's poster.
  *
- * The window is midnight starting 16 November to midnight ending 30 November in
+ * The window is midnight starting 16 November to midnight ending 6 December in
  * Sydney, written with its UTC offset (AEDT, +11:00) so it is the same instant
  * for a shopper in Perth or abroad.
  *
@@ -64,16 +65,16 @@ export const BLACK_FRIDAY_2026: SalePromo = {
   id: "black-friday-2026",
   window: {
     startsAt: Date.parse("2026-11-16T00:00:00+11:00"),
-    endsAt: Date.parse("2026-12-01T00:00:00+11:00"),
+    endsAt: Date.parse("2026-12-07T00:00:00+11:00"),
   },
   href: "/shop",
   bar: {
-    text: "Black Friday Sale: up to 40% off selected training gear, 16 to 30 Nov",
-    shortText: "Black Friday: up to 40% off selected gear, 16 to 30 Nov",
+    text: "Black Friday Sale: up to 40% off selected training gear, 16 Nov to 6 Dec",
+    shortText: "Black Friday: up to 40% off selected gear, until 6 Dec",
     linkLabel: "Shop now",
   },
   banner: {
-    eyebrow: "Black Friday · 16 to 30 Nov",
+    eyebrow: "Black Friday · 16 Nov to 6 Dec",
     heading: "Up to 40% off",
     body: "Selected training gear and kit offers. Training kits from $35.",
     tiers: [
